@@ -314,7 +314,54 @@
     <section id="projects" class="projects">
       <div class="container">
         <h2 class="section-heading"><span class="section-heading__prompt">$</span> ls ./projects</h2>
-        <p class="projects__note"># case studies serão publicados aqui conforme forem concluídos &mdash; nada abaixo é apresentado como finalizado.</p>
+
+        <article class="project-feature">
+          <div class="project-feature__body">
+            <ul class="project-meta" aria-label="Informações do projeto">
+              <li class="project-meta__status">concluído &middot; em produção</li>
+              <li>projeto comercial</li>
+              <li>2026</li>
+            </ul>
+
+            <h3 class="project-feature__title">ERP para Construção Civil</h3>
+            <p class="project-feature__subtitle">Sistema de Gestão de Obras e Finanças</p>
+            <p class="project-feature__desc">
+              ERP desenvolvido integralmente do zero e comercializado para uma empresa do setor de
+              construção civil &mdash; em produção e utilizado por aproximadamente 10 usuários.
+            </p>
+
+            <div class="project-feature__focus">
+              <div>
+                <p class="project-feature__focus-title">~/security</p>
+                <ul class="chips" aria-label="Segurança">
+                  <li>JWT + HttpOnly</li>
+                  <li>RBAC</li>
+                  <li>Permissões granulares</li>
+                  <li>Logs de auditoria</li>
+                  <li>VPN</li>
+                </ul>
+              </div>
+              <div>
+                <p class="project-feature__focus-title">~/quality-assurance</p>
+                <ul class="chips" aria-label="Quality Assurance">
+                  <li>Testes manuais e automatizados</li>
+                  <li>Testes de API</li>
+                  <li>Testes de segurança</li>
+                  <li>Regras de negócio</li>
+                </ul>
+              </div>
+            </div>
+
+            <p class="project-feature__stack">
+              <span class="project-feature__stack-label">stack:</span>
+              Laravel &middot; PHP &middot; PostgreSQL &middot; React &middot; TypeScript &middot; Tailwind CSS
+            </p>
+
+            <a class="btn btn--ghost" href="projects/erp-construcao-civil.html">[ ver case study ]</a>
+          </div>
+        </article>
+
+        <p class="projects__note"># próximos case studies &mdash; os projetos abaixo estão em planejamento e não são apresentados como finalizados.</p>
 
         <div class="projects__grid">
           <article class="project-card">
